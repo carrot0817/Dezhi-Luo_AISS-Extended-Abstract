@@ -5,18 +5,18 @@ version: 1
 project:
   # An id unique in the journal.
   # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: aiss-luo-2026-INK
+  title: Ontological and epistemic considerations in applying the Iterative Natural Kinds strategy to consciousness science
   github: https://github.com/ai-sentience/aiss-paper-template
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
   # authors:
   #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
+  #       given: Dezhi
+  #       family: Luo
+  #     orcid: 0009-0008-6407-5593
   #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
+  #       - University College London
+  #     email: dezhi.luo.24@ucl.ac.uk
   #     corresponding: true
   #     roles:
   #       - conceptualization

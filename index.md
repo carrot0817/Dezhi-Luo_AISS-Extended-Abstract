@@ -7,7 +7,6 @@ data_availability: |
   Code and data: There is no code or data associated with this work.
 ---
 
-% The same title as in myst.yml.
 # Ontological and epistemic considerations in applying the Iterative Natural Kinds strategy to consciousness science
 
 ## Background

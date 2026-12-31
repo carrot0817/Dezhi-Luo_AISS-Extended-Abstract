@@ -33,4 +33,4 @@ Several questions remain open: what the optimal architecture for the proximity-g
 
 ## Use of AI tools
 
-A large language model (Claude Fable 5.2) was used to assist with writing, specifically to check grammar, improve conciseness, and review consistency with arguments and expressions across sections. All content and citations were determined and verified by the authors.
+A large language model (Claude Fable 5.2) was used to assist with writing, specifically to check grammar and improve conciseness. In the full paper on which this report is based on, it is additionally used to review consistency with arguments and expressions across sections. All content and citations were determined and verified by the authors.
